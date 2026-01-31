@@ -1,4 +1,4 @@
-## Hi there 👋
+## Yo, I'm Chinmay👋
 
 🎓 Information Science & Engineering student<br/>
 🧠 Comfortable with Python, Pandas, NumPy<br/>
